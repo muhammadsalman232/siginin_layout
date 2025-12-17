@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Singin Layout</string>
+    <string name="leaf_image">Leaf Image</string>
+    <string name="sign_in_btn">Sign In </string>
+    <string name="create_account">Create an account</string>
+    <string name="tv_welcome">Welcome Back</string>
+    <string name="et_full_name">Full Name</string>
+    <string name="check_box">Remember Me</string>
+    <string name="et_forget_password">Forget Password?</string>
+    <string name="btn_login">Login</string>
+    <string name="tv_register">Register </string>
+    <string name="box_check">Remember Me</string>
+    <string name="et_password_forget">Forget Password?</string>
+    <string name="facebook_img">Facebook Icon</string>
+    <string name="img_instagram">Instagram Icon</string>
+    <string name="img_twitter">Twitter Icon</string>
+    <string name="tv_top_area">The best app for your plants</string>
+    <string name="tv_new_account">Create your new account</string>
+    <string name="tv_name">Full Name </string>
+<string name="et_username">Username or email</string>
+    <string name="tl_password">Password</string>
+    <string name="tv_continue_account">____Or With continue with____ </string>
+    <string name="img_plant">Plant Picture</string>
+</resources>
